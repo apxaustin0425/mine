@@ -1,0 +1,63 @@
+{
+  "target": "http://juice-shop.local:3000",
+  "scan_time": "2025-12-21T15:40:48.598603Z",
+  "statistics": {
+    "requests_made": 77,
+    "urls_crawled": 1,
+    "forms_found": 0,
+    "vulnerabilities": {
+      "medium": 4
+    }
+  },
+  "discovered_urls": [],
+  "findings": [
+    {
+      "id": "08c88dad",
+      "type": "Insecure HTTP Methods",
+      "severity": "medium",
+      "url": "http://juice-shop.local:3000",
+      "description": "Dangerous HTTP method PUT is enabled",
+      "evidence": [
+        "Status: 403"
+      ],
+      "curl_command": "curl -X PUT 'http://juice-shop.local:3000'",
+      "timestamp": "2025-12-21T15:40:48.558510Z"
+    },
+    {
+      "id": "85464e12",
+      "type": "Insecure HTTP Methods",
+      "severity": "medium",
+      "url": "http://juice-shop.local:3000",
+      "description": "Dangerous HTTP method DELETE is enabled",
+      "evidence": [
+        "Status: 403"
+      ],
+      "curl_command": "curl -X DELETE 'http://juice-shop.local:3000'",
+      "timestamp": "2025-12-21T15:40:48.563051Z"
+    },
+    {
+      "id": "8cc0e034",
+      "type": "Insecure HTTP Methods",
+      "severity": "medium",
+      "url": "http://juice-shop.local:3000",
+      "description": "Dangerous HTTP method TRACE is enabled",
+      "evidence": [
+        "Status: 403"
+      ],
+      "curl_command": "curl -X TRACE 'http://juice-shop.local:3000'",
+      "timestamp": "2025-12-21T15:40:48.567196Z"
+    },
+    {
+      "id": "13ad7ced",
+      "type": "Insecure HTTP Methods",
+      "severity": "medium",
+      "url": "http://juice-shop.local:3000",
+      "description": "Dangerous HTTP method CONNECT is enabled",
+      "evidence": [
+        "Status: 400"
+      ],
+      "curl_command": "curl -X CONNECT 'http://juice-shop.local:3000'",
+      "timestamp": "2025-12-21T15:40:48.570471Z"
+    }
+  ]
+}
