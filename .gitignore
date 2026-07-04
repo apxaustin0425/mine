@@ -26,3 +26,6 @@ static/
 # OS
 .DS_Store
 Thumbs.db
+
+# Third-party tools cloned for local deployment (not vendored)
+/VulnClaw/
